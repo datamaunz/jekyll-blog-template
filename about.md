@@ -1,8 +1,8 @@
 ---
-layout: about
-title: About
+layout: how to land a tech job under 6 months
+title: olomu faith elohor
 ---
 
-## About
+## welcome to faith website
 
 Hi, nice to meet you.
